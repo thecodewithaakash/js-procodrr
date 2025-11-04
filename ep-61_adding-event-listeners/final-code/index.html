@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adding Event Listeners</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body style="font-family: cursive;">
+    <!-- <h1 onclick="console.log('clicked...')">Adding Event Listeners</h1> -->
+    <!-- <h1 onclick="sayHi()">Adding Event Listeners</h1> -->
+       <h1>Adding Event Listeners</h1>
+    <div  class="container">
+      <div class="card add-card" title="Add New Card">+</div>
+
+      <!-- <div class="card" ondblclick="console.log('double cliked...')"></div> -->
+    </div>
+  </body>
+</html>
+
+
+<!-- 
+
+<h1 onclick="sayHi()">Adding Event Listeners</h1>
+
+- the onclick attribute is used to add an event listener directly in the HTML element.
+- internal working: when the element is clicked, the sayHi() function is called, which logs "Hi there!" to the console.
+- internally onClick return handler function then the function is executed when the event occurs.
+- like this: function onClick(event) { sayHi(); }
+
+<div class="card" ondblclick="console.log('double cliked...')"></div>
+
+- like this: function onDblClick(event) { console.log('double cliked...'); }
+
+
+<h1 onclick="console.log('clicked...')">Adding Event Listeners</h1>
+
+like this: function onClick(event) { console.log('clicked...'); }
+
+-->

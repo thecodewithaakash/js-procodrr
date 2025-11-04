@@ -1,0 +1,5 @@
+- https://web.dev/articles/vitals
+- accessibility : MDN 
+- https://web.dev/
+- https://micro-frontends.org/
+- book : microFrontend in Action

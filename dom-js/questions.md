@@ -1,0 +1,3 @@
+- whole browser UI is dom becuase we console.log(document) so it's give complete html ?
+- in Javascript everything is Object's ? think as a FPT
+- I didn’t touch the HTML file — but i  just told JS to change the DOM’s memory version of it it means in browser/javascript everything is object ? right

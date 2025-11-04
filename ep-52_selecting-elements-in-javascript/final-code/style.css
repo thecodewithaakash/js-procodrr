@@ -1,0 +1,13 @@
+#css-image {
+    border: 4px solid green;
+}
+
+/* 
+[alt="javascript roadmap"] {
+    border: 4px solid hotpink;
+} */
+
+
+[alt] {
+    border: 4px solid hotpink;
+}

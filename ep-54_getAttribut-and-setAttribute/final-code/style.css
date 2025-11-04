@@ -1,0 +1,27 @@
+#css-image {
+    border: 4px solid green;
+}
+
+[alt="javascript roadmap"] {
+    border: 4px solid hotpink;
+}
+
+p b {
+    /* display: none; */
+    /* visibility: hidden; */
+    /* opacity: 0; */
+    /* pointer-events: none; */
+}
+
+[procodrr] {
+    color: blue;
+}
+
+[procodrr="aakash"] {
+    color: orangered;
+}
+
+#heading{
+    background: #000;
+    color: white;
+}

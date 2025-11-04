@@ -1,0 +1,19 @@
+.container{
+    display: grid;
+    grid-template-rows: 1fr;
+    grid-template-columns: 1fr;
+   
+    width: 50%;
+}
+
+.shortcuts{
+    width: 100%;
+}
+
+button{
+    width: 100px;
+}
+
+.options{
+    display: flex;
+}

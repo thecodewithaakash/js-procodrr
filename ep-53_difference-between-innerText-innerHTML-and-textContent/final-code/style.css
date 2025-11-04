@@ -1,0 +1,16 @@
+#css-image {
+    border: 4px solid green;
+}
+
+[alt="javascript roadmap"] {
+    border: 4px solid hotpink;
+}
+
+p b {
+    /* display: none;  */
+    /* visibility: hidden; */
+
+    /* for this below code we are not able to point/hover/focus on particular text  */
+    /* opacity: 0;
+    pointer-events: none; */
+}
