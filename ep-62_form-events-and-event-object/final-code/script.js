@@ -46,14 +46,19 @@ let inputValue
 // The blur event is fired when an element has lost focus.
 
 // usernameInput.addEventListener('blur', (e) => {
-//     console.log(e.type);
+//     // console.log(e.type);
 //     inputValue = e.target.value
 //     paragraph.innerText = e.target.value
+//     console.log(e);
+    
 // })
 
+// pointerEvent
 form.addEventListener('submit', (e) => {
     e.preventDefault()
-    const myFormData = new FormData(form)
+    // const myFormData = new FormData(form)
+    const myFormData = new FormData(e.target)
+    // console.log(myFormData.values());
 
     for (const p of myFormData.entries()) {
         console.log(p);
@@ -72,6 +77,17 @@ form.addEventListener('submit', (e) => {
 // })
 
 
+
+// Object.entries returns an array of a given object's own enumerable string-keyed property [key, value] pairs.
+
+// const obj = {name: 'Aakash', age: 22, profession: 'developer'}
+// for (const o of Object.entries(obj)) {
+//     console.log(o);
+// }
+
+// - The "@" symbol is encoded in a URL as %40
+
+
 /* 
 
 ### Questions:
@@ -85,5 +101,8 @@ form.addEventListener('submit', (e) => {
 - execution context of browser's event loop ?
 - execution context in javascript ?
 - how to know which console.log executes first  ?
+- what is event propagation ?
+- event capturing vs event bubbling ?
+- is javascript has more specivity over html attributes ?
 
 */
