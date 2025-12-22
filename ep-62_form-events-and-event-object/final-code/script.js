@@ -55,19 +55,37 @@ let inputValue
 
 // pointerEvent
 form.addEventListener('submit', (e) => {
-    e.preventDefault()
-    // const myFormData = new FormData(form)
+
+   // e.target === form/element checks if the event originated from the element itself
+
+
+    // console.log(e);
+    e.preventDefault() // it prevents the default behaviour of form submission which reloads the page.
+
+
+    // In JavaScript, the FormData object allows you to construct a set of key/value pairs representing form data to be sent to a server, often using the Fetch API or
+    //  XMLHttpRequest. You can create an empty object with new FormData() or pass an HTML form element directly to the constructor to populate it automatically.
+    //  Key-value pairs are added using the append() method, which can also handle file uploads. 
+
+    // const myFormData = new FormData(form) // FormData is constructor 
+    // console.log(myFormData);
+
     const myFormData = new FormData(e.target)
     // console.log(myFormData.values());
+    console.log(myFormData.entries()); // returning iterator {}
+    
 
     for (const p of myFormData.entries()) {
         console.log(p);
     }
 })
-
+ 
 // form.addEventListener('click', (e) => {
 //     e.preventDefault()
-//     console.log(e);
+//     // console.log(e.target); // clicked element 
+//     // console.log(e.currentTarget); // only for form/parent element
+    
+
 //     // console.log('From Clicked');
 // })
 
@@ -90,6 +108,9 @@ form.addEventListener('submit', (e) => {
 
 /* 
 
+### Notes:
+- preserve log in browser console to see the logs after page reload.
+
 ### Questions:
 - how addEventListener works ? 
 - what is event object ?
@@ -104,5 +125,29 @@ form.addEventListener('submit', (e) => {
 - what is event propagation ?
 - event capturing vs event bubbling ?
 - is javascript has more specivity over html attributes ?
+- what is use of focus and blur,change events  in real world applications ?
+- Explore new FormData(form) in Js ? 
 
+*/
+
+
+/* 
+1.What is the primary purpose of form events in JavaScript?
+ans: To perform actions on form submission or reset
+- To validate form data
+
+2.What is the event object in JavaScript?
+ans: An object that represents the event that occurred
+
+3.What is the change event in JavaScript?
+ans: Triggered when the value of a form element changes
+
+4.What is the focus event in JavaScript?
+ans:  Triggered when a form element gains focus
+
+5.What is the input event in JavaScript?
+ans: Triggered immediately whenever the value of a form element changes (as the user types or edits).
+
+6.What is the difference between an event listener and an event handler in JavaScript?
+ans: An event listener is a function that is called when an event occurs, while an event handler is a function that is called when an event is triggered.
 */

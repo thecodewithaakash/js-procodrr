@@ -1,0 +1,15 @@
+.item {
+  padding: 10px;
+  margin: 5px;
+  background: #f0f0f0;
+  border: 1px solid #ccc;
+  cursor: grab;
+}
+
+.zone {
+  min-height: 100px;
+  margin: 10px;
+  padding: 10px;
+  background: #e0ffe0;
+  border: 2px dashed #4caf50;
+}

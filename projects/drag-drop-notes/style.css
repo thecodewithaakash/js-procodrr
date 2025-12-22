@@ -1,0 +1,79 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+}
+
+.input-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 2rem;
+    width: 50%;
+}
+
+input,textarea{
+    display: block;
+    padding: 1rem;
+    width: 100%;
+    margin-right: 12px;
+    border-radius: 12px;
+    outline: none;
+    margin-top: 12px;
+}
+
+button{
+    margin-top: 12px;
+    padding: 1rem;
+    width: 10%;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-radius: 12px;
+    float: right;
+}
+
+.notes-container {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    place-items: center;
+    width: 100%;
+}
+
+.sticky-card {
+  margin: 12px;
+  cursor: pointer;
+  width: 75%;
+  box-shadow: 10px 10px 10px lightblue;
+}
+
+.notes {
+  padding: 2rem;
+  background-color: orangered;
+  color: white;
+  margin-top: 12px;
+}
+
+/*
+
+- The CSS box-shadow property is used to apply one or more shadows to an element.
+- box-shadow:vertical(px) horizontal(px)  color;
+- box-shadow: vertical(px) horizontal(px) blur(px) color;
+- box-shadow: vertical(px) horizontal(px) blur(px) spread-radius(px) color;
+
+- The inset parameter changes the shadow from an outer shadow (outset) to an inner shadow (inside an element's frame).
+- vertical(px) horizontal(px) blur(px) color inset;
+
+- To attach more than one shadow to an element, add a comma-separated list of shadows.
+- box-shadow: 5px 5px 8px blue, 10px 10px 8px red, 15px 15px 8px green;
+
+
+
+*/

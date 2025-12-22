@@ -1,0 +1,18 @@
+#drag-container {
+  display: flex;
+  gap: 20px;
+  margin-top: 50px;
+}
+#dragItem {
+  background: #007bff;
+  color: white;
+  padding: 20px;
+  cursor: grab;
+}
+#dropZone {
+  border: 2px dashed #999;
+  width: 200px;
+  height: 100px;
+  text-align: center;
+  padding-top: 40px;
+}

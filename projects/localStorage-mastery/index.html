@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile Dashboard</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="headerText">Personal Profile Dashboard</h1>
+        <div class="card">
+            <div class="inputForm">
+                <h1>Edit you Profile</h1>
+                <label for="name">Name</label>
+                <input class="inputField name" type="text" name="name" placeholder="Name...">
+
+                <label for="age">Age</label>
+                <input class="inputField age" type="text" name="age" placeholder="age...">
+
+                <label for="bio ">Bio</label>
+                <textarea class="inputField bio"  name="bio" id=""></textarea>
+
+                <label for="pic">Profile picture</label>
+                <input class="file" accept="image/*" type="file" name="pic" id="file">
+
+                <button class="btn">Toggle Theme</button>
+
+            </div>
+            <div class="preview">
+                <h1>Live Preview</h1>
+                <div class="profile">
+                    <img class="pic" src="./img/pic.jpeg" alt="">
+                    <h3 class="title">Aakash Saha</h3>
+                    <h3 class="picAge">20</h3>
+                    <p class="picBio">I am Frontend Specialist at UBER, i love UI & buildings things with JavaScript.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

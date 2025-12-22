@@ -1,0 +1,21 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+}
+
+#books{
+    display: flex;
+    flex-direction: column;
+}
+
+#dragBox{
+    position: relative;
+    top: 200px;
+    height: 30vh;
+    width: 100%;
+    background-color: white;
+    border: 2px solid black;
+}
