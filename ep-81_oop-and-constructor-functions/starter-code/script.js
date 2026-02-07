@@ -1,18 +1,32 @@
-function createUser(firstName, lastName, age) {
-  const user = {
-    firstName,
-    lastName,
-    age,
-    getAgeYear () {
-      return new Date().getFullYear() - user.age
-    },
-  }
-  return user
-}
+// function createUser(firstName, lastName, age) {
+//   const user = {
+//     firstName,
+//     lastName,
+//     age,
+//     // getBirthYear: createUser.commonMethods.getBirthYear
+//   }
+//   return user
+// }
 
+// createUser.commonMethods = {
+//   getBirthYear() {
+//     return new Date().getFullYear() - this.age
+//   },
+// }
 
-const user1 = createUser('Aman', 'Mishra', 32)
-const user2 = createUser('Anurag', 'Singh', 72)
+// function CreateUser(firstName, lastName, age) {
+//   this.firstName = firstName
+//   this.lastName = lastName
+//   this.age = age
+// }
 
-const arr1 = [1,2]
-const arr2 = [3, 4]
+// CreateUser.prototype.getBirthYear = function() {
+//   return new Date().getFullYear() - this.age
+// }
+
+// CreateUser.prototype.getFullName = function() {
+//   return this.firstName + ' ' + this.lastName
+// }
+
+// const user1 = new CreateUser('Aman', 'Mishra', 32)
+// const user2 = new CreateUser('Anurag', 'Singh', 72)

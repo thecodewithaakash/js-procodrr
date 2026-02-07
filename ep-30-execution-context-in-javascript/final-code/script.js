@@ -1,11 +1,11 @@
-// "use strict";
+"use strict";
 
 // debugger
 
 // Global Execution Context - full hoisted during memory creation phase
 // sayHi()
-// window.sayHi();
-this.sayHi();
+window.sayHi();
+// this.sayHi();
 
 // console.log(text);
 // console.log(this.text); // here "this" keyword refer to the window Object
@@ -26,11 +26,12 @@ var text = 'Hello World'
 // even function creates its own execution context -  function Local Scope
 function sayHi() { 
 
-    // console.log("text ",text); 
+    console.log("text ",this.text); 
 
     const a = 14
     const b = 12
     var text = 'hello mom!'
+     console.log("text ",this.text); 
     console.log(a,b);
     
     add(7, 9)
@@ -48,7 +49,7 @@ function sayHi() {
             - text = 'hello mom!'
             - add(7, 9) -> creates own new Execution Context for add function
     ### Observations:
-    - at end of sayHi execution context is destroyed and control goes back to global execution context
+    - at the end of sayHi execution context is destroyed and control goes back to global execution context
        - i mean function local scope is removed from call stack, it will not shown in scope section of dev tools.
        - it's removed from call stack.
     */
@@ -103,7 +104,7 @@ console.log('Program Ended');
 
 
 - in global execution context 'this' points to 'window' object.
-- in function execution context 'this' also points to 'window' object.
+- in function execution context 'this' also points to  function 'window' object.
 - in strict mode 'this' inside function execution context will be 'undefined'.
 
 ### What actually happens in the Memory Creation Phase
@@ -156,13 +157,38 @@ console.log('Program Ended');
 
 
 
-1. 
-
-
-
-
-
 */
 
 
 
+/*
+1.What is an execution context in JavaScript, and what are the different types of execution contexts? 
+
+- it as an **environment** in which JavaScript code runs.
+
+ Types of Execution Contexts
+
+ 1. **Global Execution Context (GEC)**:
+ - it created when first time JavaScript file loaded. 
+ - Phases of Global Execution Context:
+    - Memory Creation Phase
+        1. Variables are fully hoisted means we can access before initialization.
+        2. functions is also fully hoisted & declared means we can access before initialization.
+        3. let & const also hoisted but in temporal dead zone.
+        4. "this or window" keyword point the global object
+
+        ex: userName: undefined
+            userAge: undefined
+
+    - Code Execution phase:
+        - userName: "Anurag Singh Procodrr"
+        - userAge: 26
+
+2. Function Execution Context:
+- Each function creates their own execution context.
+- "this" keyword or window object point to the function Scope(local).
+    
+
+
+2.How is the execution context created and managed during the execution of JavaScript code?
+*/

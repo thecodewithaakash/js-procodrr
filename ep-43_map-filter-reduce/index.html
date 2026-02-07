@@ -5,8 +5,16 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Map, Filter, Reduce</title>
-    <script src="script.js"></script>
-    <script src="script2.js"></script>
+    <!-- If multiple script.js files are included in index.html, 
+     a script can access variables from an earlier script only if that earlier script is loaded first. -->
+    <!-- <script src="script.js"></script>  -->
+    <!-- here script.js loaded first so script2.js able to access script.js file variables/things because 
+    script.js loaded before script2.js but script.js is not able to access script2.js variables/thing -->
+    <!-- <script src="script2.js"></script> -->
+
+
+    <!-- <script src="practice.js"></script> -->
+     <script src="questions.js"></script>
   </head>
   <body style="font-family: cursive">
     <div class="container">
@@ -14,3 +22,36 @@
     </div>
   </body>
 </html>
+
+<!--
+### How script loading works (first principles)
+
+* Browser parses HTML **top to bottom**
+* Each `<script>` is **executed immediately when encountered**
+* Variables/functions are added to the **global scope (`window`)**
+
+```html
+<script src="script.js"></script>
+<script src="script2.js"></script>
+```
+
+### What this means
+
+* `script2.js` **CAN access** variables/functions from `script.js`
+* `script.js` **CANNOT access** anything from `script2.js`
+* Reason: `script2.js` **does not exist yet** when `script.js` runs
+
+### Key notes (production-level)
+
+* This is **execution order dependency**
+* Leads to **tight coupling** and fragile code
+* Modern practice:
+
+  * Use **ES Modules (`type="module"`)**
+  * Or bundlers (Webpack, Vite) to manage dependencies explicitly
+
+**Rule to remember:**
+> JavaScript can only access what has already been executed.
+
+
+-->
